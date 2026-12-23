@@ -1,0 +1,41 @@
+id,question,expected_slug,alt_slugs,in_scope
+q01,"Sur une paire 100 % Santé, est-ce que le client a quelque chose à payer ?",100-sante-optique-suivi-reglements,part-secu-part-mutuelle-reste-a-charge-lunettes,1
+q02,"La mutuelle a viré sa part pour une paire de classe A mais la Sécu n'a rien payé, que dois-je faire ?",100-sante-optique-suivi-reglements,,1
+q03,Un client bénéficiaire de la C2S doit-il avancer de l'argent pour ses lunettes ?,c2s-optique-suivi-dossiers,,1
+q04,À quelle fréquence un patient C2S de plus de 16 ans peut-il changer de lunettes ?,c2s-optique-suivi-dossiers,,1
+q05,Quels documents dois-je envoyer à mon expert-comptable à la fin du mois ?,cloture-mois-comptable-opticien,,1
+q06,Pourquoi le chiffre d'affaires du mois n'est pas égal à ce que j'ai encaissé ?,cloture-mois-comptable-opticien,,1
+q07,Combien de temps est valable un accord de prise en charge d'une mutuelle ?,demande-prise-en-charge-optique,,1
+q08,"La plateforme ne répond pas à ma demande de prise en charge depuis plusieurs jours, comment relancer ?",demande-prise-en-charge-optique,,1
+q09,"Le client a choisi une autre monture après l'accord de la mutuelle, que faire ?",demande-prise-en-charge-optique,rejet-mutuelle-optique,1
+q10,Quelle est la durée de validité d'une ordonnance de lunettes ?,demande-prise-en-charge-optique,rejet-mutuelle-optique,1
+q11,Au bout de combien de jours dois-je relancer une mutuelle qui n'a pas payé ?,dossier-mutuelle-impaye-opticien,remboursements-mutuelle-optique,1
+q12,Quel est le délai maximal de paiement de la part Sécu ?,dossier-mutuelle-impaye-opticien,,1
+q13,Quelles informations préparer avant d'appeler la plateforme pour un dossier impayé ?,dossier-mutuelle-impaye-opticien,,1
+q14,Est-ce qu'un simple fichier Excel suffit pour suivre le tiers payant de mon magasin ?,excel-ou-logiciel-tiers-payant,tableau-excel-suivi-tiers-payant-opticien,1
+q15,Un logiciel de suivi du tiers payant remplace-t-il mon logiciel métier d'optique ?,excel-ou-logiciel-tiers-payant,,1
+q16,Est-ce que je peux garder le chèque d'un client en attendant que sa mutuelle le rembourse ?,hors-tiers-payant-cheque-opticien,,1
+q17,Pendant combien de temps un chèque peut-il être encaissé ?,hors-tiers-payant-cheque-opticien,,1
+q18,Comment calculer le reste à charge du client sur une paire de lunettes ?,part-secu-part-mutuelle-reste-a-charge-lunettes,reste-a-charge-opticien,1
+q19,Pourquoi la Sécu rembourse-t-elle si peu sur des lunettes de classe B ?,part-secu-part-mutuelle-reste-a-charge-lunettes,,1
+q20,Quelle est la différence entre une plateforme de tiers payant et un réseau de soins ?,plateformes-tiers-payant-optique,,1
+q21,Comment savoir quelle plateforme gère la complémentaire d'un client ?,plateformes-tiers-payant-optique,,1
+q22,Comment pointer un avis de paiement de mutuelle ligne par ligne ?,pointage-avis-de-paiement-mutuelle,,1
+q23,"J'ai reçu un virement qui ne correspond à aucun dossier, que faire ?",pointage-avis-de-paiement-mutuelle,,1
+q24,"Quelle différence entre un avis de paiement, un relevé et un décompte ?",pointage-avis-de-paiement-mutuelle,,1
+q25,Quels sont les motifs de rejet les plus fréquents en optique ?,rejet-mutuelle-optique,,1
+q26,"La mutuelle a rejeté le dossier pour droits fermés, le client doit-il payer ?",rejet-mutuelle-optique,c2s-optique-suivi-dossiers,1
+q27,Comment relancer poliment un client qui n'a pas payé son reste à charge ?,relance-reste-a-charge-client-opticien,,1
+q28,"Vaut-il mieux relancer un client par SMS, par mail ou par téléphone ?",relance-reste-a-charge-client-opticien,,1
+q29,Combien de temps une mutuelle met-elle à rembourser un opticien ?,remboursements-mutuelle-optique,dossier-mutuelle-impaye-opticien,1
+q30,Que faire quand la mutuelle rembourse moins que le montant prévu ?,remboursements-mutuelle-optique,reste-a-charge-opticien,1
+q31,Faut-il demander un acompte au client à la commande ?,reste-a-charge-opticien,,1
+q32,Quelle est la différence entre la part AMO et la part AMC ?,suivi-tiers-payant-opticien,,1
+q33,À quelle fréquence faut-il pointer les virements des mutuelles ?,suivi-tiers-payant-opticien,pointage-avis-de-paiement-mutuelle,1
+q34,Quelles colonnes mettre dans un tableau Excel de suivi du tiers payant ?,tableau-excel-suivi-tiers-payant-opticien,,1
+q35,Quelle formule Excel utiliser pour compter les jours d'attente d'un dossier ?,tableau-excel-suivi-tiers-payant-opticien,,1
+q36,Quel est le taux de TVA applicable aux lentilles de contact ?,,,0
+q37,Comment est remboursée une aide auditive de classe 1 pour un patient appareillé ?,,,0
+q38,Une pharmacie peut-elle faire le tiers payant sur les médicaments génériques ?,,,0
+q39,Comment régler la hauteur de montage d'un verre progressif pour un client presbyte ?,,,0
+q40,Quel logiciel de caisse choisir pour un restaurant ?,,,0
