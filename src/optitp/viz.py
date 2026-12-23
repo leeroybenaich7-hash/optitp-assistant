@@ -187,7 +187,7 @@ def plot_hit_at_k(df: pd.DataFrame, name: str = "11_retrieval_hit_at_k") -> plt.
     ax.set_xlabel("k (number of retrieved chunks)")
     ax.set_ylabel("hit@k (expected guide in top-k)")
     ax.set_title("Retrieval quality on the 35 in-scope test questions")
-    ax.legend(title="embedding / chunking", fontsize=8, loc="lower right")
+    sns.move_legend(ax, "upper left", bbox_to_anchor=(1.01, 1), title="embedding / chunking", fontsize=8)
     return _save(fig, name)
 
 
@@ -196,7 +196,7 @@ def plot_threshold(scores: pd.DataFrame, threshold: float, name: str = "12_refus
     fig, ax = plt.subplots(figsize=(8, 4))
     sns.stripplot(data=scores, x="top_score", y="scope", hue="scope", palette=PALETTE[:2],
                   size=7, jitter=0.15, ax=ax, legend=False)
-    ax.axvline(threshold, color="#C0504D", ls="--", label=f"refusal threshold = {threshold:.2f}")
+    ax.axvline(threshold, color="#C0504D", ls="--", label=f"refusal threshold = {threshold:.3f}")
     ax.set_xlabel("cosine similarity of the best chunk")
     ax.set_ylabel("")
     ax.set_title("Best retrieval score: in-scope vs out-of-scope questions")
@@ -209,15 +209,18 @@ def plot_prompt_comparison(df: pd.DataFrame, name: str = "13_prompt_v1_vs_v2") -
 
     ``df`` columns: prompt, check, value.
     """
-    fig, ax = plt.subplots(figsize=(9, 4.5))
-    sns.barplot(data=df, x="check", y="value", hue="prompt", palette=[PALETTE[3], PALETTE[0]], ax=ax)
+    fig, ax = plt.subplots(figsize=(10, 4.5))
+    n = df["prompt"].nunique()
+    sns.barplot(data=df, x="check", y="value", hue="prompt", palette=[PALETTE[3], PALETTE[1], PALETTE[0]][-n:],
+                ax=ax)
     for p in ax.patches:
-        if p.get_height() > 0:
+        if p.get_width() > 0 and not np.isnan(p.get_height()):
             ax.annotate(f"{p.get_height():.2f}", (p.get_x() + p.get_width() / 2, p.get_height()),
-                        ha="center", va="bottom", fontsize=8)
+                        ha="center", va="bottom", fontsize=7)
     ax.set_ylim(0, 1.1)
+    sns.move_legend(ax, "lower center", bbox_to_anchor=(0.5, -0.32), ncol=n, title=None, frameon=False)
     ax.set_xlabel("")
     ax.set_ylabel("share of questions")
-    ax.set_title("Answer checks: naive prompt (v1) vs engineered prompt (v2)")
+    ax.set_title("Answer checks on the 40 test questions: naive prompt v1 vs engineered prompt v2")
     plt.setp(ax.get_xticklabels(), fontsize=8)
     return _save(fig, name)

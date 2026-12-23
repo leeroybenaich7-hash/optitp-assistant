@@ -1,0 +1,4 @@
+,answered_in_scope,cites_source,cites_expected_guide,cites_all_sources,refused_out_of_scope,decision_accuracy,avg_seconds
+v1 naive (no threshold),1.0,0.0,0.0,0.0,0.0,0.875,6.303344638452108
+v2 engineered (no threshold),1.0,0.8571428571428571,0.8285714285714286,0.2571428571428571,0.8,0.975,2.7932265895768067
+v2 + threshold 0.855 (final),1.0,0.8571428571428571,0.8285714285714286,0.2571428571428571,1.0,1.0,2.9182444038888207

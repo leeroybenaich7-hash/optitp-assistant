@@ -100,6 +100,6 @@ LLM_FALLBACK_MODEL: str = "Qwen/Qwen2.5-0.5B-Instruct"
 TOP_K: int = 4
 # If the best cosine similarity is below this value we refuse without calling
 # the LLM. The value is chosen in notebook 03 (see reports/metrics).
-SIMILARITY_THRESHOLD: float = 0.80
+SIMILARITY_THRESHOLD: float = 0.855
 REFUSAL_MESSAGE: str = "Je ne trouve pas cette information dans les guides."
 RANDOM_SEED: int = 42
