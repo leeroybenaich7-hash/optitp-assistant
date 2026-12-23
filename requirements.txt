@@ -1,0 +1,31 @@
+# Python 3.12 — pinned versions used to produce the reported results
+# Data & visualisation
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+# Scraping & cleaning
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+# Classical ML & deep learning
+scikit-learn==1.10.0
+torch==2.16.0
+# Pre-trained models & vector database
+transformers==4.57.6
+sentence-transformers==5.7.0
+accelerate==1.16.0
+faiss-cpu==1.16.1
+# Interface
+gradio==6.17.3
+# Notebooks, tests, slides, demo video
+jupyter==1.1.1
+ipykernel==7.4.0
+nbconvert==7.18.0
+nbformat==5.11.1
+pytest==9.2.0
+python-pptx==1.0.2
+playwright==1.66.1
+pillow==12.3.0
+Pygments==2.21.1
+tabulate==0.10.0
