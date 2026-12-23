@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Model caches / large artefacts
+.cache/
+models/
+hf_cache/
+*.safetensors
+*.bin
+
+# Scraped guide text and derived corpora: NOT committed (it is the site's SEO content).
+# Rebuild locally with:  python -m optitp.build_index
+data/raw/
+data/processed/
+data/index/
+
+# Video work files (only the final demo mp4 is committed)
+demo/work/
+demo/raw/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets (none are needed, but never commit them)
+.env
+*.key
