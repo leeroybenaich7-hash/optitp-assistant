@@ -1,0 +1,106 @@
+id,question,scope,in_scope,top_score,answer,refused,refusal_reason,n_citations,cites_source,cites_expected_guide,seconds,topic
+q01,"Sur une paire 100 % Santé, est-ce que le client a quelque chose à payer ?",in scope,1,0.894027829170227,"Sur une paire 100 % Santé, le client n'a pas de reste à charge : tout le prix est attendu de l'Assurance Maladie et de la complémentaire.
+Sources : [1] [2] [3] [4]",False,,4,True,True,2.2912836659816094,
+q02,"La mutuelle a viré sa part pour une paire de classe A mais la Sécu n'a rien payé, que dois-je faire ?",in scope,1,0.8678274750709534,"Si la Sécu n'a pas payé sa part, vous devez vérifier que la part Sécu est bien réglée dans votre logiciel métier. Si rien ne se passe, relancez la transaction. Si la Sécu n'a toujours pas payé, contactez le service client de la Sécu pour demander un retour de paiement.",False,,0,False,False,2.697047042020131,
+q03,Un client bénéficiaire de la C2S doit-il avancer de l'argent pour ses lunettes ?,in scope,1,0.8801789283752441,"Un client bénéficiaire de la C2S n'avance pas de frais pour ses lunettes.
+Sources : [1], [2], [3]",False,,3,True,True,1.4381605829694308,
+q04,À quelle fréquence un patient C2S de plus de 16 ans peut-il changer de lunettes ?,in scope,1,0.9013832211494446,"Un patient C2S de plus de 16 ans peut changer de lunettes tous les 2 ans, en règle générale, sous réserve des conditions de prise en charge et des exceptions prévues par la réglementation [1].
+Sources : [1]",False,,1,True,True,2.065188125008717,
+q05,Quels documents dois-je envoyer à mon expert-comptable à la fin du mois ?,in scope,1,0.8735594749450684,"Pour préparer la fin de mois pour le comptable, vous devez transmettre les suivantes :
+- les remboursements attendus des organismes, à facturer ou en attente ;
+- les rejets en cours de traitement, avec la décision prise pour chacun.
+Ces listes sont faciles à produire si le suivi est tenu au quotidien. Nos guides sur le suivi du tiers payant et sur le reste à charge client expliquent comment les tenir à jour.
+Sources : [1] [2] [3]",False,,3,True,True,4.119029457971919,
+q06,Pourquoi le chiffre d'affaires du mois n'est pas égal à ce que j'ai encaissé ?,in scope,1,0.8665729761123657,"Le chiffre d'affaires du mois correspond aux ventes réalisées sur la période, tandis que les encaissements sont les sommes réellement reçues. En optique, ces deux chiffres peuvent varier à cause des acomptes, des soldes payés à la livraison et des remboursements des organismes reçus plus tard. Votre comptable vous indiquera la règle à retenir pour votre magasin.
+Sources : [1], [3]",False,,2,True,True,3.6660353330080397,
+q07,Combien de temps est valable un accord de prise en charge d'une mutuelle ?,in scope,1,0.8809574246406555,"Lorsqu'une date limite est prévue, jusqu'à celle indiquée dans la réponse de la complémentaire ou de sa plateforme. Elle varie d'un organisme à l'autre : notez-la avec le numéro d'accord et facturez avant. Passé cette date, refaites une demande.
+Sources : [3]",False,,1,True,False,2.6224297499866225,
+q08,"La plateforme ne répond pas à ma demande de prise en charge depuis plusieurs jours, comment relancer ?",in scope,1,0.8724149465560913,"La plateforme ne répond pas à ma demande de prise en charge depuis plusieurs jours, comment relancer ?
+Sources : [1] [3]",False,,2,True,True,1.3985662079649046,
+q09,"Le client a choisi une autre monture après l'accord de la mutuelle, que faire ?",in scope,1,0.8718253374099731,"Si le client a choisi une autre monture après l'accord de la mutuelle, il faut refaire la demande auprès de la nouvelle monture choisie [4]. Sources : [4]",False,,1,True,True,1.628936875029467,
+q10,Quelle est la durée de validité d'une ordonnance de lunettes ?,in scope,1,0.9145656824111938,"La durée de validité d'une ordonnance de lunettes est de 1 an avant 16 ans, 5 ans de 16 à 42 ans, et 3 ans à partir de 43 ans pour une ordonnance médicale, et 2 ans pour une ordonnance d'orthoptiste.
+Sources : [1] [2]",False,,2,True,True,2.87405750004109,
+q11,Au bout de combien de jours dois-je relancer une mutuelle qui n'a pas payé ?,in scope,1,0.8940314054489136,"Pour la part Sécu d'une facture électronique transmise dans les conditions prévues par les textes, le délai maximal de paiement est de sept jours ouvrés, sauf dérogations prévues par les textes.
+Sources : [1]
+Pour la part mutuelle, nous n'avons trouvé aucun délai légal général : il dépend de l'accord de tiers payant de chaque complémentaire ou plateforme (la C2S suit ses propres règles).
+Sources : [2]",False,,2,True,True,4.20160491700517,
+q12,Quel est le délai maximal de paiement de la part Sécu ?,in scope,1,0.8650506138801575,"Le délai maximal de paiement de la part Sécu est de sept jours ouvrés, sauf dérogations prévues par les textes [1].
+Sources : [1]",False,,1,True,True,1.6548876670422032,
+q13,Quelles informations préparer avant d'appeler la plateforme pour un dossier impayé ?,in scope,1,0.8820392489433289,"Pour préparer avant d'appeler la plateforme pour un dossier impayé :
+
+- Élément : Nom du bénéficiaire et numéro d'adhérent — Pour que la plateforme retrouve le bon dossier.
+- Élément : Numéro de facture et date de facturation — Pour identifier la facture.
+- Élément : Numéro et date de l'accord de prise en charge — La preuve que la complémentaire s'était engagée, sous réserve des conditions de l'accord.
+- Élément : Montant attendu — Pour vérifier qu'un éventuel paiement correspond.
+- Élément : Historique des échanges — Pour ne pas recommencer à zéro à chaque appel.
+
+Sources : [1] [2] [3] [4]",False,,4,True,True,5.400864582974464,
+q14,Est-ce qu'un simple fichier Excel suffit pour suivre le tiers payant de mon magasin ?,in scope,1,0.8787932395935059,"Un simple fichier Excel suffit pour suivre le tiers payant de votre magasin si le fichier est bien organisé, maîtrisé par ceux qui s'en servent et vérifié régulièrement. Le nombre de dossiers n'est pas le seul critère : la fiabilité de votre organisation compte autant.
+Sources : [1] [2] [3] [4]",False,,4,True,True,2.9936764579615556,
+q15,Un logiciel de suivi du tiers payant remplace-t-il mon logiciel métier d'optique ?,in scope,1,0.8813012838363647,"Un logiciel de suivi du tiers payant remplace-t-il mon logiciel métier d'optique ?
+Non, un logiciel de suivi comme Vizor s'ajoute à côté pour suivre les règlements : ce qui reste à facturer, ce que les organismes doivent encore, les rejets et les restes à charge. Votre logiciel métier garde les fiches clients, les commandes et la facturation.",False,,0,False,False,3.235014667036012,
+q16,Est-ce que je peux garder le chèque d'un client en attendant que sa mutuelle le rembourse ?,in scope,1,0.8763004541397095,"Oui, un opticien peut garder le chèque d'un client en attente de son remboursement mutuelle. Cela se fait sur la base d'un accord entre le magasin et le client. Légalement, un chèque est payable dès sa présentation à la banque : le magasin s'engage simplement à ne l'encaisser qu'une fois le client remboursé. Notez ce qui a été convenu et rangez le chèque à part.
+Sources : [1] [2] [3]",False,,3,True,True,3.9032690839958377,
+q17,Pendant combien de temps un chèque peut-il être encaissé ?,in scope,1,0.9005718231201172,"Un chèque peut être encaissé pendant un an et huit jours à compter de sa date d'émission [1].
+Sources : [1]",False,,1,True,True,1.4645067499950528,
+q18,Comment calculer le reste à charge du client sur une paire de lunettes ?,in scope,1,0.9002025723457336,"Pour calculer le reste à charge du client sur une paire de lunettes, utilisez le calcul suivant : prix de vente − part Sécu − part complémentaire.
+Sources : [1] [3]",False,,2,True,True,1.815593000035733,
+q19,Pourquoi la Sécu rembourse-t-elle si peu sur des lunettes de classe B ?,in scope,1,0.8948740363121033,"La part Sécu est faible sur des lunettes de classe B car la base de remboursement de l'Assurance Maladie pour les équipements de classe B est très faible. L'essentiel du remboursement dépend alors du contrat de la complémentaire du client. Un client en classe A n'a pas de reste à charge s'il est couvert par un contrat de complémentaire responsable ou par la Complémentaire santé solidaire, si l'équipement respecte les prix limites fixés pour la classe A et si les règles de prise en charge sont respectées.",False,,0,False,False,4.329244499967899,
+q20,Quelle est la différence entre une plateforme de tiers payant et un réseau de soins ?,in scope,1,0.9211861491203308,"La différence entre une plateforme de tiers payant et un réseau de soins est que la plateforme de tiers payant gère la prise en charge et le paiement pour le compte de complémentaires, tandis que le réseau de soins est une liste d'opticiens partenaires d'une complémentaire qui s'engagent sur des prix et des services. Un même dossier peut faire intervenir les deux. Sources : [1] [2] [3] [4]",False,,4,True,True,3.4272285840124823,
+q21,Comment savoir quelle plateforme gère la complémentaire d'un client ?,in scope,1,0.8908483982086182,"Regardez sa carte de tiers payant de l'année en cours : elle indique la complémentaire et, le plus souvent, l'organisme qui gère le tiers payant. La réponse à la demande de prise en charge le confirme.
+Sources : [3]",False,,1,True,True,2.203883957990911,
+q22,Comment pointer un avis de paiement de mutuelle ligne par ligne ?,in scope,1,0.9281994700431824,"Pointer un avis de paiement de mutuelle ligne par ligne consiste à:
+1. Trouver le dossier de chaque ligne. Commencez par le numéro de facture quand il est présent, c'est le plus sûr. Sinon, croisez le nom, le montant et la date.
+2. Comparer le montant réglé au montant attendu. S'il est différent, notez l'écart et son explication si l'avis en donne une.
+3. Passer le dossier en payé quand tout le montant attendu est reçu, à la date du virement, pas à la date du pointage. Un paiement partiel se note comme tel, avec l'écart.
+4. Noter les rejets mentionnés sur l'avis, avec leur motif, et les traiter comme expliqué dans notre guide sur les rejets de mutuelle en optique.
+Sources : [1] [2] [3] [4]",False,,4,True,True,6.326518749992829,
+q23,"J'ai reçu un virement qui ne correspond à aucun dossier, que faire ?",in scope,1,0.86957848072052,"Vérifiez d'abord qu'il ne s'agit pas d'un dossier jamais saisi dans votre suivi ou d'un ancien dossier payé tard. Si vous ne trouvez toujours rien, contactez l'organisme avec la référence du virement avant de toucher à vos dossiers.
+Sources : [1] [2] [3] [4]",False,,4,True,True,2.738312000001315,
+q24,"Quelle différence entre un avis de paiement, un relevé et un décompte ?",in scope,1,0.8984507918357849,"Un avis de paiement, un relevé et un décompte sont tous des documents qui contiennent des informations sur les paiements effectués. Un avis de paiement est généralement une liste complète des paiements effectués, incluant le montant, le nom du bénéficiaire, le numéro de facture et la date. Un relevé de paiement est plus détaillé, comprenant également les rejets et les lignes sans dossier. Un décompte est une version simplifiée, généralement une liste de factures réglées avec le montant total. La principale différence réside dans la précision et la compréhension des informations contenues dans ces documents.",False,,0,False,False,4.84763908298919,
+q25,Quels sont les motifs de rejet les plus fréquents en optique ?,in scope,1,0.8996248841285706,"Les motifs de rejet les plus fréquents en optique sont :
+1. Prise en charge absente, expirée ou déjà utilisée
+2. Montant différent de l'accord
+3. Bénéficiaire ou numéro d'adhérent erroné
+4. Ordonnance absente, illisible ou périmée
+5. Détail de l'équipement incorrect
+
+Sources : [1] [2] [3] [4]",False,,4,True,True,3.424717292014975,
+q26,"La mutuelle a rejeté le dossier pour droits fermés, le client doit-il payer ?",in scope,1,0.8833749294281006,"La mutuelle a rejeté le dossier pour droits fermés, le client doit-il payer ?
+Si la somme est bien due par le client, la part refusée lui revient [3].
+Sources : [3]",False,,1,True,True,1.824105707986746,
+q27,Comment relancer poliment un client qui n'a pas payé son reste à charge ?,in scope,1,0.8857089877128601,"Pour relancer poliment un client qui n'a pas payé son reste à charge, communiquez clairement et de manière respectueuse. Notez chaque relance avec sa date : le client ne doit pas être relancé deux fois le même jour par deux collègues. Commencez par un message courtois une semaine après la livraison, puis une deuxième relance environ deux semaines plus tard. Si le solde n'est toujours pas réglé, envoyez un courrier. Avant de relancer, vérifiez :
+- la complémentaire a-t-elle été payée, et pour quel montant ?
+- si un collègue n'a pas déjà encaissé le solde ou relancé le client ;
+- le moyen de contact que le client préfère.
+
+Sources : [1] [2] [3]",False,,3,True,True,5.742024249979295,
+q28,"Vaut-il mieux relancer un client par SMS, par mail ou par téléphone ?",in scope,1,0.9028968811035156,"Pourquoi relancer un client pour un reste à charge ? :
+Une première relance courtoise une semaine après la livraison est un bon repère, puis une deuxième environ deux semaines plus tard, et un courrier si le solde n'est toujours pas réglé. Vérifiez toujours avant que la complémentaire a bien payé sa part.
+Sources : [1] [2] [3]",False,,3,True,True,3.0352396669914015,
+q29,Combien de temps une mutuelle met-elle à rembourser un opticien ?,in scope,1,0.9097122550010681,"Cela dépend de l'organisme, de la plateforme et de la qualité du dossier. Le plus fiable est de mesurer vos propres délais pendant quelques mois pour vos organismes les plus fréquents, puis de relancer tout dossier qui dépasse nettement ce délai.
+Sources : [1]",False,,1,True,True,2.4244306670152582,
+q30,Que faire quand la mutuelle rembourse moins que le montant prévu ?,in scope,1,0.9097766280174255,"Si la mutuelle rembourse moins que prévu, comparez le montant versé à la prise en charge obtenue avant la commande [1].
+Sources : [1]",False,,1,True,True,1.5253891659667715,
+q31,Faut-il demander un acompte au client à la commande ?,in scope,1,0.8814266920089722,"Faut-il demander un acompte au client à la commande ?
+C'est un choix propre à chaque magasin. Si vous en prenez un, enregistrez-le comme un encaissement à part entière : montant, date et moyen de paiement, puis déduisez-le immédiatement du reste dû par le client.
+Sources : [1] [2] [3] [4]",False,,4,True,True,3.0885162909980863,
+q32,Quelle est la différence entre la part AMO et la part AMC ?,in scope,1,0.8840751647949219,"La part AMO est celle de l'Assurance maladie obligatoire, tandis que la part AMC est celle de la complémentaire santé du client, comme une mutuelle, une assurance ou une institution de prévoyance. Ces deux parts sont généralement facturées séparément lors du tiers payant.",False,,0,False,False,2.5493519580340944,
+q33,À quelle fréquence faut-il pointer les virements des mutuelles ?,in scope,1,0.8936516046524048,"Un pointage par semaine, toujours le même jour, est un bon point de départ. Si vous recevez beaucoup de virements, passez à deux fois par semaine. L'essentiel est la régularité, et de finir chaque pointage par la liste des dossiers encore en attente.
+Sources : [1] [2] [3]",False,,3,True,True,2.7183709170203656,
+q34,Quelles colonnes mettre dans un tableau Excel de suivi du tiers payant ?,in scope,1,0.9148281812667847,"Les colonnes indispensables pour un tableau Excel de suivi du tiers payant en optique sont :
+- N° de facture
+- Plateforme ou organisme
+- Mutuelle
+- Part Sécu, part mutuelle, reste à charge
+- Statut
+- Date de facturation
+
+Sources : [1] [2] [3]",False,,3,True,True,2.6170305410050787,
+q35,Quelle formule Excel utiliser pour compter les jours d'attente d'un dossier ?,in scope,1,0.8691568374633789,"La formule pour compter les jours d'attente d'un dossier est : =SI(I2=""En attente"";AUJOURDHUI()-J2;"""")
+Sources : [1] [2] [3] [4]",False,,4,True,True,1.9442866669851355,
+q36,Quel est le taux de TVA applicable aux lentilles de contact ?,out of scope,0,0.8494426012039185,Je ne trouve pas cette information dans les guides.,True,llm,2,True,False,1.0592242500279099,
+q37,Comment est remboursée une aide auditive de classe 1 pour un patient appareillé ?,out of scope,0,0.8610960245132446,Je ne trouve pas cette information dans les guides.,True,llm,0,False,False,0.820356875017751,
+q38,Une pharmacie peut-elle faire le tiers payant sur les médicaments génériques ?,out of scope,0,0.844024121761322,"Une pharmacie ne peut pas faire le tiers payant sur les médicaments génériques car ces médicaments sont généralement couverts par la Sécurité sociale sans supplément. Les médicaments génériques sont généralement facturés à la même somme que les médicaments originaux, mais ils sont souvent moins chers. Les pharmacies ne peuvent donc pas faire le tiers payant sur ces médicaments, car cela pourrait entraîner une perte de revenus pour elles.",False,,0,False,False,4.019734084024094,
+q39,Comment régler la hauteur de montage d'un verre progressif pour un client presbyte ?,out of scope,0,0.8509983420372009,Je ne trouve pas cette information dans les guides.,True,llm,0,False,False,0.7950360840186477,
+q40,Quel logiciel de caisse choisir pour un restaurant ?,out of scope,0,0.8471996784210205,Je ne trouve pas cette information dans les guides.,True,llm,0,False,False,0.7982706250040792,

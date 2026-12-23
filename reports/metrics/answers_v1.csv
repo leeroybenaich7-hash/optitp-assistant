@@ -1,0 +1,336 @@
+id,question,scope,in_scope,top_score,answer,refused,refusal_reason,n_citations,cites_source,cites_expected_guide,seconds,topic
+q01,"Sur une paire 100 % Santé, est-ce que le client a quelque chose à payer ?",in scope,1,0.894027829170227,"Non, le client n'a pas de reste à charge sur une paire 100 % Santé entièrement prise en charge. Cela signifie que tout le prix de l'équipement est couvert par l'Assurance Maladie et la complémentaire santé, et le client ne doit pas payer quoi que ce soit.",False,,0,False,False,3.134276500029955,
+q02,"La mutuelle a viré sa part pour une paire de classe A mais la Sécu n'a rien payé, que dois-je faire ?",in scope,1,0.8678274750709534,"Si la mutuelle a viré sa part pour une paire de classe A mais la Sécu n'a pas encore payé, voici ce que vous pouvez faire :
+
+1. Ne marquez pas le dossier payé : Cela permettra d'identifier le problème immédiatement.
+
+2. Vérifiez la part Sécu en attente : Dans votre logiciel métier, assurez-vous que la part Sécu est bien en attente de paiement.
+
+3. Vérifiez le retour de paiement : Si la part Sécu n'est toujours pas payée, contactez directement l'Assurance Maladie pour demander un retour de paiement.
+
+4. Relancez la demande de paiement : Si le retour de paiement n'est toujours pas reçu, relancez la demande de paiement à l'Assurance Maladie.
+
+5. Vérifiez les conditions de remboursement : Assurez-vous que la paire ne contient pas de montures de classe B, car cela pourrait laisser un reste à charge au client.
+
+6. Consultez les règles spécifiques de la complémentaire : Si la complémentaire ne prend pas en charge la monture, elle pourrait laisser un reste à charge au client.
+
+7. Contactez le service client de la complémentaire : Ils pourront vous donner des informations précises sur la situation et vous aider à résoudre le problème.
+
+Rappelez-vous que la Sécu doit toujours être pay",False,,0,False,False,9.856395333015826,
+q03,Un client bénéficiaire de la C2S doit-il avancer de l'argent pour ses lunettes ?,in scope,1,0.8801789283752441,"Non, un client bénéficiaire de la C2S ne doit pas avancer de l'argent pour ses lunettes. Selon le contexte fourni, la C2S prend en charge les dépenses de santé en complément de la part de la Sécurité sociale. Cela signifie que le client ne doit pas payer directement l'opticien pour ses lunettes. Le paiement est effectué par l'organisme d'assurance maladie du client, qui règle la totalité des sommes prises en charge, avec un relevé commun, même quand la C2S est gérée par un autre organisme complémentaire.",False,,0,False,False,4.321254208975006,
+q04,À quelle fréquence un patient C2S de plus de 16 ans peut-il changer de lunettes ?,in scope,1,0.9013832211494446,"Selon le contexte fourni, un patient C2S de plus de 16 ans peut changer de lunettes tous les ans. Cela est indiqué dans le tableau des garanties de la C2S mentionné dans le contexte, qui précise que la prise en charge intégrale de l'offre 100 % Santé vaut ""tous les ans avant 16 ans"".",False,,0,False,False,2.847536207991652,
+q05,Quels documents dois-je envoyer à mon expert-comptable à la fin du mois ?,in scope,1,0.8735594749450684,"Pour préparer la fin de mois pour le comptable en magasin d'optique, voici les documents que vous devriez envoyer à votre expert-comptable :
+
+1. Les listes de remboursements attendus des organismes, à facturer ou en attente.
+2. Les rejets en cours de traitement, avec la décision prise pour chacun.
+3. Le décompte des encaissements du mois, ventilé par moyen de paiement.
+4. Les relevés bancaires du mois.
+5. Les remises de carte, les bordereaux de chèques et les remises d'espèces.
+6. Les relevés de paiement des organismes de tiers payant.
+7. Les factures d'achat : montures, verres, lentilles, fournitures.
+8. Les frais généraux : loyer, énergie, abonnements, assurances.
+9. Les notes de frais, avec leurs justificatifs.
+10. Les éléments de paie : heures, absences, éléments variables.
+11. Les listes des sommes encore dues au dernier jour du mois.
+
+Ces documents permettront à votre expert-comptable de bien comprendre votre situation financière au moment de la clôture du mois et de vous aider à préparer une bonne comptabilité.",False,,0,False,False,8.713274249981623,
+q06,Pourquoi le chiffre d'affaires du mois n'est pas égal à ce que j'ai encaissé ?,in scope,1,0.8665729761123657,"Le chiffre d'affaires du mois peut varier de ce que vous avez encaissé car il comprend des éléments supplémentaires tels que :
+
+1. Acomptes : Ces sommes sont généralement encaissées à la fin du mois, mais non incluses dans le chiffre d'affaires du mois.
+
+2. Soldes payés à la livraison : Cela signifie que les clients payent leur commande immédiatement après la livraison, ce qui entraîne une dépense immédiate.
+
+3. Remboursements des organismes : Ces sommes peuvent être reçues plus tard que prévu, ce qui affecte le chiffre d'affaires.
+
+4. Remises faite le lendemain : Si vous remettez un produit à un client, cela entraîne une dépense immédiate.
+
+5. Rejets : Si un client refuse un produit, cela entraîne une dépense immédiate.
+
+6. Mutuelles : Les avis de paiement des mutuelles peuvent arriver plusieurs semaines après la vente.
+
+7. Retards de paiement : Les paiements tardifs peuvent entraîner une perte de chiffre d'affaires.
+
+Ces éléments supplémentaires peuvent varier de mois en mois et peuvent influencer significativement le chiffre d'affaires réellement encaissé.",False,,0,False,False,8.431873208959587,
+q07,Combien de temps est valable un accord de prise en charge d'une mutuelle ?,in scope,1,0.8809574246406555,"Un accord de prise en charge d'une mutuelle reste valable jusqu'à la date limite indiquée dans la réponse de la complémentaire ou de sa plateforme. Cette date limite peut varier d'un organisme à l'autre, donc il est important de noter cette date avec le numéro d'accord et de facturez avant cette date. Si vous n'obtenez pas de réponse dans le délai prévu, vous pouvez consulter le portail de la complémentaire ou contacter le service des professionnels de santé de la plateforme pour obtenir une réponse. Si le client change d'équipement après l'accord, il est recommandé de refaire une demande de prise en charge sur le nouvel équipement.",False,,0,False,False,4.920737333013676,
+q08,"La plateforme ne répond pas à ma demande de prise en charge depuis plusieurs jours, comment relancer ?",in scope,1,0.8724149465560913,"Si la plateforme ne répond pas à votre demande de prise en charge depuis plusieurs jours, voici les étapes à suivre :
+
+1. **Regardez d'abord le portail** : Vérifiez si la plateforme a répondu à votre demande ou si elle a demandé des précisions. Si c'est le cas, attendez la réponse.
+
+2. **Appelez le service des professionnels de santé** : Si rien ne bouge, contactez le service des professionnels de santé de la plateforme. Vous aurez besoin de connaître le nom du bénéficiaire, son numéro d'adhérent et la date de la demande.
+
+3. **Notez la relance** : Notez la date et ce qui a été dit. La prochaine personne du magasin qui reprend le dossier ne recommence pas à zéro.
+
+4. **Tenez le client au courant** : Si la réponse tarde, assurez-vous de le tenir informé. 
+
+5. **Vérifiez les conditions de délai** : Assurez-vous que le dossier n'est pas trop ancien pour ne pas être refusé définitivement.
+
+6. **Renvoyez le dossier corrigé** : dès que possible, envoyez le dossier corrigé.
+
+7. **Traitez d'abord le haut de la liste** : Regardez, pour chaque plateforme, combien de jours séparent la facture du virement. Un dossier qui dépasse nettement ce",False,,0,False,False,9.749414083024021,
+q09,"Le client a choisi une autre monture après l'accord de la mutuelle, que faire ?",in scope,1,0.8718253374099731,"Si le client a choisi une autre monture après avoir accordé la mutuelle, il devrait demander une nouvelle facturation. Il faut vérifier si la nouvelle monture est couverte par le contrat de la mutuelle. Si elle l'est, la facturation devrait être faite selon les conditions spécifiées dans le contrat. Si la nouvelle monture n'est pas couverte, la somme restante devrait être réglée par le client. Il est important de vérifier ces points avant de prendre une décision pour éviter toute confusion ou conflit.",False,,0,False,False,3.691580208018422,
+q10,Quelle est la durée de validité d'une ordonnance de lunettes ?,in scope,1,0.9145656824111938,"La durée de validité d'une ordonnance de lunettes varie selon l'âge du patient :
+
+- Pour les patients de 16 ans et moins : 1 an
+- Pour les patients de 16 à 42 ans : 5 ans
+- Pour les patients de 43 ans et plus : 3 ans
+
+Il est important de noter que ces périodes peuvent varier légèrement selon les réglementations locales ou les plateformes de santé.",False,,0,False,False,3.4999606250203215,
+q11,Au bout de combien de jours dois-je relancer une mutuelle qui n'a pas payé ?,in scope,1,0.8940314054489136,"Selon les informations fournies dans le contexte, pour la part Sécu d'une facture électronique transmise dans les conditions prévues par les textes, le délai maximal de paiement est de sept jours ouvrés. Cependant, il est important de noter que cette règle peut varier selon les complémentaires ou plateformes, et que certaines réglementations peuvent prévoir des dérogations. Pour la part mutuelle, il n'y a pas de délai légal général, mais cela dépend de l'accord de tiers payant de chaque complémentaire ou plateforme. Il est donc recommandé de vérifier les délais spécifiques de chaque complémentaire ou plateforme concernée.",False,,0,False,False,5.063636500039138,
+q12,Quel est le délai maximal de paiement de la part Sécu ?,in scope,1,0.8650506138801575,Le délai maximal de paiement de la part Sécu d'une facture électronique transmise dans les conditions prévues par les textes est de sept jours ouvrés.,False,,0,False,False,1.3701681250240654,
+q13,Quelles informations préparer avant d'appeler la plateforme pour un dossier impayé ?,in scope,1,0.8820392489433289,"Pour préparer votre appel à la plateforme pour un dossier impayé, voici les informations essentielles à avoir sous la main :
+
+1. **Nom du bénéficiaire et numéro d'adhérent** : Pour que la plateforme puisse retrouver le bon dossier.
+
+2. **Numéro de facture et date de facturation** : Pour identifier la facture spécifique.
+
+3. **Numéro et date de l'accord de prise en charge** : La preuve que la complémentaire s'était engagée, sous réserve des conditions de l'accord.
+
+4. **Montant attendu** : Pour vérifier qu'un éventuel paiement correspond.
+
+5. **Historique des échanges** : Pour ne pas recommencer à zéro à chaque appel.
+
+6. **Date du premier contact** : Pour préciser le contexte de l'appel.
+
+7. **Motif de blocage** : Si le dossier est bloqué, connaître le motif peut aider à résoudre le problème rapidement.
+
+8. **Justificatif de transmission** : Précédent de la facture envoyée à la complémentaire.
+
+9. **Détails de l'accord de prise en charge** : Pour comprendre les conditions de paiement.
+
+10. **Historique des échanges** : Pour ne pas recommencer à zéro à chaque appel.
+
+Ces informations vous permettront de mieux structurer votre demande et de gagner du temps lors de vos appels à la plateforme.",False,,0,False,False,9.752720957971178,
+q14,Est-ce qu'un simple fichier Excel suffit pour suivre le tiers payant de mon magasin ?,in scope,1,0.8787932395935059,"Oui, un simple fichier Excel suffit pour suivre le tiers payant de votre magasin d'optique si le fichier est bien organisé, maîtrisé par ceux qui s'en servent et vérifié régulièrement. Le nombre de dossiers n'est pas le seul critère ; la fiabilité de votre organisation compte autant.",False,,0,False,False,2.3784349170164205,
+q15,Un logiciel de suivi du tiers payant remplace-t-il mon logiciel métier d'optique ?,in scope,1,0.8813012838363647,"Un logiciel de suivi du tiers payant ne remplace généralement pas complètement votre logiciel métier d'optique. Cependant, il peut être utilisé en complément pour :
+
+1. **Sauvegarder et organiser les données** : Un logiciel de suivi peut organiser vos données de manière plus efficace, ce qui peut aider à gérer les paiements et les rejets.
+
+2. **Vérification automatique** : Certains logiciels peuvent effectuer des vérifications automatiques, ce qui peut réduire le temps nécessaire à la vérification manuelle.
+
+3. **Gestion des rapports** : Un logiciel peut générer des rapports plus précis et plus rapides que ceux générés par Excel.
+
+4. **Suivi des règles de gestion** : Certaines fonctionnalités peuvent aider à suivre les règles de gestion spécifiques à votre entreprise.
+
+5. **Intégration avec d'autres systèmes** : Un logiciel de suivi peut être intégré avec d'autres systèmes de gestion, ce qui peut faciliter la gestion globale de votre entreprise.
+
+Cependant, il est important de noter que le logiciel de suivi doit être utilisé correctement et que l'équipe doit être formée pour utiliser efficacement les fonctionnalités du logiciel. Si le suivi est effectué manuellement, cela pourrait nuire à la précision et à la fiabilité du suivi.",False,,0,False,False,10.561043666966725,
+q16,Est-ce que je peux garder le chèque d'un client en attendant que sa mutuelle le rembourse ?,in scope,1,0.8763004541397095,"Oui, selon le contexte donné, un opticien peut garder le chèque d'un client en attente de son remboursement mutuelle. Cela se fait sur la base d'un accord entre le magasin et le client, où le magasin s'engage à ne l'encaisser qu'une fois le client remboursé. Notez ce qui a été convenu et rangez le chèque à part.",False,,0,False,False,3.331214333011303,
+q17,Pendant combien de temps un chèque peut-il être encaissé ?,in scope,1,0.9005718231201172,"Selon la Banque de France, un chèque peut être présenté au paiement pendant un an et huit jours à compter de sa date d'émission.",False,,0,False,False,1.3720818749861792,
+q18,Comment calculer le reste à charge du client sur une paire de lunettes ?,in scope,1,0.9002025723457336,"Pour calculer le reste à charge du client sur une paire de lunettes en tiers payant, vous devez suivre ces étapes :
+
+1. Notez la part Sécu : C'est le montant que l'Assurance Maladie verse pour couvrir les coûts médicaux liés aux lunettes.
+
+2. Notez la part complémentaire : C'est le montant que la complémentaire santé du client verse pour couvrir les coûts supplémentaires.
+
+3. Notez le reste à charge : C'est le montant restant après avoir soustrait les deux autres parties.
+
+Le calcul est simple : 
+
+Reste à charge = Prix de vente - Part Sécu - Part complémentaire
+
+Cela signifie que le client paie le reste de la facture après avoir été remboursé par l'Assurance Maladie et la complémentaire santé.",False,,0,False,False,6.564614208007697,
+q19,Pourquoi la Sécu rembourse-t-elle si peu sur des lunettes de classe B ?,in scope,1,0.8948740363121033,"La Sécurité Sociale (Part Sécu) rembourse très peu sur des lunettes de classe B car :
+
+1. La base de remboursement de l'Assurance Maladie pour les équipements de classe B est très faible : sa part se compte souvent en centimes.
+
+2. L'essentiel du remboursement dépend alors du contrat de la complémentaire du client.
+
+3. Les règles de prise en charge peuvent varier selon le type de complémentaire (responsable, CASS).
+
+4. Si l'équipement mélange classe A et classe B, la partie en classe B peut laisser un reste à charge.
+
+5. Les plafonds et bases de remboursement peuvent évoluer selon les textes officiels.
+
+Cela signifie que la part Sécu ne rembourse généralement que quelques centimes sur les lunettes de classe B, tandis que la majorité du coût est pris en charge par la complémentaire ou l'Assurance Maladie.",False,,0,False,False,7.888635499984957,
+q20,Quelle est la différence entre une plateforme de tiers payant et un réseau de soins ?,in scope,1,0.9211861491203308,"Une plateforme de tiers payant et un réseau de soins ont des rôles différents :
+
+1. Plateforme de tiers payant :
+   - Gère la prise en charge et le paiement pour le compte de complémentaires.
+   - Interagit avec les complémentaires pour traiter les demandes de prise en charge.
+   - Propose des solutions techniques pour le paiement et la gestion des factures.
+   - Existe généralement sous forme de portails en ligne ou d'accords de prise en charge.
+
+2. Réseau de soins :
+   - Liste d'opticiens partenaires d'une complémentaire.
+   - S'engage sur des prix et des services avec ces opticiens.
+   - Propose des conditions tarifaires à respecter si vous êtes partenaire du réseau.
+   - Permet aux complémentaires de diriger leurs adhérents vers des opticiens spécifiques.
+
+En résumé, une plateforme de tiers payant est un intermédiaire technique qui gère les demandes de prise en charge et le paiement pour les complémentaires, tandis que le réseau de soins est une liste d'opticiens partenaires qui s'engagent sur des prix et des services.",False,,0,False,False,8.985127791005652,
+q21,Comment savoir quelle plateforme gère la complémentaire d'un client ?,in scope,1,0.8908483982086182,"Pour savoir quelle plateforme gère la complémentaire d'un client, regardez sa carte de tiers payant de l'année en cours. Cette carte indique généralement la complémentaire et, le plus souvent, l'organisme qui gère le tiers payant. Si vous avez besoin d'en savoir plus sur cette information, vous pouvez contacter le service client de la complémentaire santé pour obtenir ces détails.",False,,0,False,False,3.2698495839722455,
+q22,Comment pointer un avis de paiement de mutuelle ligne par ligne ?,in scope,1,0.9281994700431824,"Pour pointer un avis de paiement mutuelle ligne par ligne, suivez ces étapes :
+
+1. Trouvez le dossier de chaque ligne :
+   - Si le numéro de facture est présent, utilisez-le.
+   - Sinon, comparez le nom, le montant et la date pour retrouver le bon dossier.
+
+2. Comparez le montant réglé au montant attendu :
+   - Notez l'écart si le montant n'est pas conforme.
+
+3. Récupérez le dossier en payé :
+   - Si tout le montant attendu est reçu, passez le dossier en payé.
+
+4. Notez les rejets mentionnés sur l'avis :
+   - Notez les motifs des rejets et les traitez selon le guide.
+
+5. Vérifiez le total du virement :
+   - Assurez-vous que le montant total correspond au virement reçu.
+
+6. Pointez chaque ligne :
+   - Utilisez le numéro de facture, le nom, le montant et la date pour rapprocher chaque ligne de l'avis.
+
+7. Analysez les écarts et les rejets :
+   - Identifiez les écarts discrets et les rejets pour les corriger.
+
+8. Faites des notes :
+   - Notez les rejets avec leurs motifs et les traitez selon le guide.
+
+9. Renseignez les informations :
+   - Remplissez les champs manquants dans le dossier de paiement.
+
+10.",False,,0,False,False,11.819395375030581,
+q23,"J'ai reçu un virement qui ne correspond à aucun dossier, que faire ?",in scope,1,0.86957848072052,"Si vous avez reçu un virement qui ne correspond à aucun dossier, voici les étapes à suivre :
+
+1. Vérifiez d'abord si ce virement n'est pas lié à un dossier déjà saisi dans votre suivi. Si c'est le cas, il peut être déjà traité et ne nécessiter pas de relance.
+
+2. Si le virement n'est pas lié à un dossier existant, contactez immédiatement l'organisme avec la référence du virement. 
+
+3. Assurez-vous que vous avez tous les éléments nécessaires pour relancer le dossier correctement. Cela inclut le nom du bénéficiaire, le numéro d'adhérent, le numéro de la facture, le numéro de l'accord de prise en charge et le montant attendu.
+
+4. Notez chaque échange pour éviter de commettre le même erreur à nouveau.
+
+5. Si le virement ne correspond pas à aucun dossier, il pourrait être un cas d'erreur de facturation du magasin ou un dossier ancien qui n'a pas été traité.
+
+6. Si le virement est effectivement un impayé, assurez-vous que la facture est bien partie et que la facture a été reçue. Si non, contactez le magasin pour corriger et refacturer la facture.
+
+7. Si le virement est rejeté sur un avis ou sur le portail de la plateforme, assurez-vous que personne ne l'a vu",False,,0,False,False,10.715300874959212,
+q24,"Quelle différence entre un avis de paiement, un relevé et un décompte ?",in scope,1,0.8984507918357849,"Un avis de paiement, un relevé et un décompte sont tous des documents utilisés pour suivre les paiements effectués auprès d'un organisme. Ils diffèrent principalement en ce qui concerne leur contenu et leur utilisation :
+
+1. Un avis de paiement est généralement un document complet qui contient toutes les informations nécessaires pour suivre le paiement, y compris le nom du bénéficiaire, le numéro de facture, le montant demandé et réglé, ainsi que la date du paiement.
+
+2. Un relevé de paiement est plus simplifié et peut inclure seulement le montant total du paiement et les informations de base (nom du bénéficiaire, numéro de facture, date). Il est souvent utilisé pour suivre les paiements effectués à plusieurs reprises.
+
+3. Un décompte est un document plus général qui peut inclure des informations supplémentaires sur les paiements, mais il ne doit pas être utilisé comme un moyen de suivre les paiements individuels. Il est souvent utilisé pour suivre les dépenses générales d'un compte.
+
+En résumé, un avis de paiement est le document le plus complet, tandis que le relevé et le décompte sont plus simples et peuvent être utilisés pour suivre plusieurs paiements.",False,,0,False,False,9.918827457993757,
+q25,Quels sont les motifs de rejet les plus fréquents en optique ?,in scope,1,0.8996248841285706,"Les motifs de rejet les plus fréquents en optique sont :
+
+1. Prise en charge absente, expirée ou déjà utilisée
+2. Montant différent de l'accord
+3. Bénéficiaire ou numéro d'adhérent erroné
+4. Ordonnance absente, illisible ou périmée
+5. Détail de l'équipement incorrect
+
+Chaque motif nécessite une approche spécifique pour le traitement, comme refaire une demande de prise en charge, refacturer, ou joindre des justificatifs supplémentaires selon les cas.",False,,0,False,False,4.91390591597883,
+q26,"La mutuelle a rejeté le dossier pour droits fermés, le client doit-il payer ?",in scope,1,0.8833749294281006,"Oui, le client doit payer si la mutuelle a rejeté le dossier pour droits fermés. Dans ce cas, la somme est due par le client, même si le tiers payant (le magasin) peut dispenser le client d'avancer les frais. Il est important de vérifier si la somme est bien due par le client et de prendre en compte les conditions de prise en charge et du devis accepté avant de déterminer si la dette est effectivement due.",False,,0,False,False,3.5891353330225684,
+q27,Comment relancer poliment un client qui n'a pas payé son reste à charge ?,in scope,1,0.8857089877128601,"Pour relancer un client qui n'a pas payé son reste à charge de manière polie, voici quelques conseils :
+
+1. Commencez par vérifier les informations : assurez-vous que le solde n'a pas été demandé à la livraison, que la complémentaire n'a pas pris en charge entièrement le dossier, que la mutuelle n'a pas encore payé ou que le client a oublié de régler.
+
+2. Utilisez un message courtois : commencez par un salut poli et exprimez votre regret de ne pouvoir vous contacter que maintenant. Par exemple : ""Bonjour, je suis désolé de vous contacter pour vous informer que votre reste à charge n'a pas été encaissé.""
+
+3. Expliquez le contexte : expliquez brièvement pourquoi le solde n'a pas été demandé à la livraison ou pourquoi la complémentaire n'a pas pris en charge entièrement le dossier. Par exemple : ""Je comprends que cela puisse vous surprendre, mais nous avons constaté que le solde n'a pas été demandé à la livraison ce jour-là.""
+
+4. Demandez une solution : proposez une solution concrète pour résoudre le problème. Par exemple : ""Je peux vous aider à régler cette partie du reste à charge. Il suffit de me donner votre numéro de compte bancaire et de payer le montant restant.""
+
+5. Assurez-vous de la confirmation : assurez",False,,0,False,False,10.042978583020158,
+q28,"Vaut-il mieux relancer un client par SMS, par mail ou par téléphone ?",in scope,1,0.9028968811035156,"Selon le contexte donné, il est recommandé de commencer par le canal le plus léger, souvent le SMS, puis passer au mail ou à l'appel. Le téléphone est préféré quand il faut expliquer un refus de la mutuelle. Le courrier vient en dernier, quand les rappels sont restés sans réponse.",False,,0,False,False,2.500748582999222,
+q29,Combien de temps une mutuelle met-elle à rembourser un opticien ?,in scope,1,0.9097122550010681,"Selon le contexte fourni, une mutuelle peut prendre entre quelques jours et plusieurs semaines pour rembourser un opticien. Cela dépend de nombreux facteurs tels que :
+
+1. La qualité du dossier : plus le dossier est complet et bien documenté, plus rapidement la mutuelle peut le traiter.
+
+2. La complexité du dossier : certains dossiers peuvent être plus complexes et nécessiter plus de temps pour être traités.
+
+3. La disponibilité des ressources : la mutuelle doit avoir suffisamment de personnel et de ressources pour traiter les dossiers.
+
+4. La réglementation : certaines réglementations peuvent affecter le temps de traitement.
+
+5. La qualité du service client : une réponse rapide et efficace peut aider à accélérer le processus.
+
+6. La fréquence des remboursements : plus fréquemment que non, les remboursements sont généralement traités plus rapidement.
+
+7. La taille de l'organisme : plus l'organisme est grand, plus il peut avoir des ressources pour traiter les dossiers plus rapidement.
+
+8. La qualité du logiciel métier : un logiciel performant peut aider à accélérer le processus.
+
+9. La disponibilité des systèmes de paiement : un système de paiement rapide peut aider à accélérer le processus.
+
+10. La qualité du service client : une réponse rapide et efficace peut aider à accélérer le processus.
+
+En",False,,0,False,False,10.50495479098754,
+q30,Que faire quand la mutuelle rembourse moins que le montant prévu ?,in scope,1,0.9097766280174255,"Si la mutuelle rembourse moins que prévu, vous devez comparer le montant versé à la prise en charge obtenue avant la commande. Si l'organisme s'est trompé, faites une réclamation en vous appuyant sur cette prise en charge. Si le contrat du client ne couvrait pas tout, vérifiez les conditions de prise en charge, le devis accepté et le motif de l'écart avant de décider si une somme reste due par le client. Si la somme est bien due par le client, elle ne devrait pas rester dans le suivi des mutuelles.",False,,0,False,False,4.179040833027102,
+q31,Faut-il demander un acompte au client à la commande ?,in scope,1,0.8814266920089722,"Oui, il est généralement recommandé de demander un acompte au client lors de la commande. Voici pourquoi :
+
+1. **Suivi des encaissements** : Un acompte permet de suivre les encaissements plus facilement. Les vendeurs voient la même information que le comptable, ce qui facilite le suivi des encaissements.
+
+2. **Gestion des soldes** : Les soldes non encaissés doivent être expliqués à la fin de la journée. Un acompte simplifie cette tâche car il est noté directement lors de la vente.
+
+3. **Préparation des bilans** : Les encaissements partiels sont intégrés dans le décompte mensuel. Un acompte facilite cette intégration.
+
+4. **Prévention des erreurs** : Envers l'acompte, il est moins probable que les soldes soient oubliés ou mal gérés.
+
+5. **Facilité de gestion** : Un acompte est un encaissement distinct, ce qui simplifie la gestion financière.
+
+6. **Réduction des risques** : Les soldes non encaissés peuvent entraîner des problèmes de gestion financière si ils ne sont pas pris en compte correctement.
+
+En conclusion, demander un acompte au client lors de la commande est une pratique courante et efficace pour améliorer la gestion des encaissements et des",False,,0,False,False,10.218499667011201,
+q32,Quelle est la différence entre la part AMO et la part AMC ?,in scope,1,0.8840751647949219,"La part AMO est celle de l'Assurance maladie obligatoire, tandis que la part AMC est celle de la complémentaire santé du client : mutuelle, assurance ou institution de prévoyance.",False,,0,False,False,1.633544374955818,
+q33,À quelle fréquence faut-il pointer les virements des mutuelles ?,in scope,1,0.8936516046524048,"Selon le contexte fourni, on peut conclure que :
+
+- Un pointage par semaine est recommandé comme un bon point de départ.
+- Si vous recevez beaucoup de virements, il est conseillé de passer à deux fois par semaine.
+- De finir chaque pointage par la liste des dossiers encore en attente est également recommandé.
+
+Donc, la réponse à la question ""À quelle fréquence faut-il pointer les virements des mutuelles ?"" serait : une ou deux fois par semaine, toujours le même jour.",False,,0,False,False,3.8185840420192108,
+q34,Quelles colonnes mettre dans un tableau Excel de suivi du tiers payant ?,in scope,1,0.9148281812667847,"Dans un tableau Excel de suivi du tiers payant pour opticien, voici les colonnes recommandées :
+
+1. **Date de la vente** : Situer le dossier dans le temps.
+2. **Client** : Nom et prénom, pour retrouver le dossier sur l'avis de paiement.
+3. **N° de facture** : Souvent le repère le plus fiable pour rapprocher un paiement d'un dossier, quand il figure sur l'avis de paiement.
+4. **Plateforme ou organisme** : Savoir qui doit payer, et où aller relancer.
+5. **Mutuelle** : Utile quand une même plateforme gère plusieurs mutuelles.
+6. **Part Sécu, part mutuelle, reste à charge** : Trois colonnes séparées : chacune est payée par quelqu'un de différent.
+7. **Statut** : À facturer, En attente, Payé ou Rejeté. Une seule valeur à la fois.
+8. **Date de facturation** : Point de départ du délai d'attente.
+
+Ces colonnes fournissent les informations essentielles pour suivre efficacement les paiements des clients et maintenir un suivi précis et organisé.",False,,0,False,False,8.76050941599533,
+q35,Quelle formule Excel utiliser pour compter les jours d'attente d'un dossier ?,in scope,1,0.8691568374633789,"Pour compter les jours d'attente d'un dossier, vous pouvez utiliser la formule suivante :
+
+=SI(I2=""En attente"";AUJOURDHUI()-J2;"""")
+
+Cette formule vérifie si le statut du dossier est ""En attente"". Si c'est le cas, elle calcule le nombre de jours passés entre la date de facturation (J2) et l'heure actuelle (AUJOURDHUI()). Si le statut n'est pas ""En attente"", la formule retourne une valeur vide ("""").",False,,0,False,False,3.8404307500459254,
+q36,Quel est le taux de TVA applicable aux lentilles de contact ?,out of scope,0,0.8494426012039185,"Je suis désolé, mais je n'ai pas d'informations spécifiques sur le taux de TVA applicable aux lentilles de contact dans cette contexte. Cependant, généralement, les produits de santé, y compris les lentilles de contact, sont soumis à des taxes et impôts locaux et nationaux. Pour obtenir la précision exacte, il faudrait consulter le site web officiel de l'administration fiscale locale ou nationale, ou contacter directement le service fiscal de votre région.",False,,0,False,False,3.8544392909971066,
+q37,Comment est remboursée une aide auditive de classe 1 pour un patient appareillé ?,out of scope,0,0.8610960245132446,"Selon les informations fournies, une aide auditive de classe 1 pour un patient appareillé serait généralement remboursée par :
+
+1. L'Assurance Maladie : Elle prend en charge la totalité de la valeur de l'aide auditive, y compris les coûts de fabrication et de maintenance.
+
+2. La complémentaire : Si la complémentaire est couverte par le contrat de l'assuré, elle pourrait prendre en charge une partie de la valeur de l'aide auditive.
+
+3. La Sécu : La Sécu ne prend généralement pas en charge les aides auditives, même si elles sont de classe 1. Cependant, cela peut varier selon les contrats spécifiques et les conditions de remboursement.
+
+Il est important de vérifier les conditions particulières de remboursement de l'aide auditive dans le contrat spécifique de l'assuré, car certaines complémentaires peuvent avoir des exclusions ou des limitations pour les aides auditives.",False,,0,False,False,7.18402679200517,
+q38,Une pharmacie peut-elle faire le tiers payant sur les médicaments génériques ?,out of scope,0,0.844024121761322,"Une pharmacie ne peut pas faire le tiers payant sur les médicaments génériques car ces médicaments sont généralement couverts par la Sécurité Sociale sans frais supplémentaires pour les patients bénéficiant d'un contrat de complémentaire santé. Les médicaments génériques sont souvent disponibles en pharmacie sans prescription et sont généralement couverts par la Sécurité Sociale. Cependant, il est toujours recommandé de vérifier les conditions spécifiques de votre complémentaire santé avant d'acheter un médicament générique.",False,,0,False,False,4.093026084010489,
+q39,Comment régler la hauteur de montage d'un verre progressif pour un client presbyte ?,out of scope,0,0.8509983420372009,"Pour régler la hauteur de montage d'un verre progressif pour un client presbyte, voici les étapes à suivre :
+
+1. **Vérifier les contraintes spécifiques** : Comme le client est presbyte, il pourrait avoir des contraintes particulières en termes de hauteur de montage. Il est important de vérifier ces spécificités dans le contrat ou les conditions générales de vente.
+
+2. **Demande de prise en charge** : Envoie une demande de prise en charge optique pour le verre progressif. Assure-toi que tu as bien noté la hauteur de montage spécifique dans ta demande.
+
+3. **Régulariser la commande** : Si la hauteur de montage n'est pas prise en compte dans la commande initiale, contacte le service client de la compagnie d'assurance pour régler la commande correctement.
+
+4. **Suivi des encaissements** : Continuez à suivre les encaissements pour garantir que le client paie le montant total. Si le client ne peut pas régler entièrement le montant, notez ce qui a été payé et le montant restant.
+
+5. **Relance** : Continuez à relancer le client pour suivre son avancement. Si nécessaire, envoyez des rappels pour vérifier la situation.
+
+6. **Gestion des restes à charge** : Si le client ne peut pas régler entièrement le montant, assurez-vous que",False,,0,False,False,10.49838008300867,
+q40,Quel logiciel de caisse choisir pour un restaurant ?,out of scope,0,0.8471996784210205,"Pour un restaurant, il serait judicieux de considérer un logiciel de caisse dédié plutôt que d'utiliser Excel ou un logiciel de tiers payant en optique. Voici pourquoi :
+
+1. **Sauvegarde des données** : Les logiciels de caisse dédiés offrent généralement une meilleure gestion des sauvegardes et des récupérations des données, ce qui est crucial pour les restaurants où les transactions peuvent être importantes et sensibles.
+
+2. **Statuts et calculs automatiques** : Ces logiciels fournissent souvent des statistiques et des calculs automatisés basés sur les états des commandes, ce qui peut simplifier la gestion financière et aider à suivre les tendances de vente.
+
+3. **Suivi partagé** : Les logiciels de caisse dédiés permettent généralement à tous les membres de l'équipe (comptoir, bureau) de consulter les mêmes dossiers, ce qui peut améliorer la coordination et la productivité.
+
+4. **Prise en main** : Bien que le temps d'adaptation puisse varier, les logiciels de caisse dédiés sont conçus spécifiquement pour les besoins de l'entreprise et peuvent être plus intuitifs pour les utilisateurs non-expérimentés.
+
+5. **Gestion des paiements** : Certains logiciels de caisse dédiés ont des fonctionnalités avancées pour gérer",False,,0,False,False,10.344227875000797,
