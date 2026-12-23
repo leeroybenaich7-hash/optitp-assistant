@@ -1,0 +1,13 @@
+model,setting,metric,value,std
+TF-IDF + LogReg,1. 5-fold CV (chunks),accuracy,0.9233333333333332,0.040210077361225956
+TF-IDF + LogReg,1. 5-fold CV (chunks),macro_f1,0.9266748919885547,0.042191853578522884
+TF-IDF + LogReg,2. leave-one-guide-out,accuracy,0.2986425339366516,
+TF-IDF + LogReg,2. leave-one-guide-out,macro_f1,0.25110901353995596,
+TF-IDF + LogReg,3. 35 user questions,accuracy,0.8285714285714286,
+TF-IDF + LogReg,3. 35 user questions,macro_f1,0.8319131161236424,
+Embeddings + MLP,1. 5-fold CV (chunks),accuracy,0.8010101010101011,0.06255800287820723
+Embeddings + MLP,1. 5-fold CV (chunks),macro_f1,0.7995690294479904,0.08090116088856769
+Embeddings + MLP,2. leave-one-guide-out,accuracy,0.334841628959276,
+Embeddings + MLP,2. leave-one-guide-out,macro_f1,0.3215064395630879,
+Embeddings + MLP,3. 35 user questions,accuracy,0.7714285714285715,
+Embeddings + MLP,3. 35 user questions,macro_f1,0.7900402212166918,

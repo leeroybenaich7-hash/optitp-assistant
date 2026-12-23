@@ -143,6 +143,7 @@ def plot_model_comparison(df: pd.DataFrame, name: str = "09_model_comparison") -
                     palette=PALETTE[:3], height=4, aspect=1.1, sharey=True)
     g.set_axis_labels("", "score")
     g.set_titles("{col_name}")
+    sns.move_legend(g, "lower center", bbox_to_anchor=(0.45, -0.1), ncol=2, title=None, frameon=False)
     for ax in g.axes.flat:
         ax.set_ylim(0, 1.05)
         for p in ax.patches:
