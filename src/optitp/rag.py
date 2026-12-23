@@ -55,6 +55,13 @@ def extract_citations(text: str, n_sources: int) -> list[int]:
     return seen
 
 
+def strip_question_echo(answer: str, question: str) -> str:
+    """Small models sometimes start by repeating the question: remove that echo."""
+    if answer.lower().startswith(question.lower().rstrip(" ?")):
+        answer = answer[len(question):].lstrip(" ?:\n")
+    return answer
+
+
 def is_refusal(text: str) -> bool:
     """True if the model used the refusal sentence (tolerant to quotes/punctuation)."""
     return "je ne trouve pas cette information" in text.lower()
@@ -127,7 +134,7 @@ class RAGPipeline:
 
         gen = self.llm.generate(PROMPTS[self.prompt_version](question, hits))
         res.generation_s = gen.seconds
-        res.answer = gen.text
+        res.answer = strip_question_echo(gen.text, question)
         res.cited = extract_citations(gen.text, len(hits))
         # Guardrail 2: the model itself says the excerpts do not contain the answer.
         if is_refusal(gen.text):
