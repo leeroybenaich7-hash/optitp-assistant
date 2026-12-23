@@ -41,11 +41,12 @@ class TfidfTopicClassifier:
 
     name = "TF-IDF + LogReg"
 
-    def __init__(self, C: float = 10.0) -> None:
+    def __init__(self, alpha: float = 0.1) -> None:
         self.pipeline = Pipeline([
             ("tfidf", TfidfVectorizer(tokenizer=_identity_tokens, lowercase=False, token_pattern=None,
                                       ngram_range=(1, 2), min_df=1, sublinear_tf=True)),
-            ("logreg", LogisticRegression(C=C, max_iter=5000, class_weight="balanced",
+            # alpha = 1/C (scikit-learn >= 1.10 naming): weak L2 regularisation.
+            ("logreg", LogisticRegression(alpha=alpha, max_iter=5000, class_weight="balanced",
                                           random_state=config.RANDOM_SEED)),
         ])
 
